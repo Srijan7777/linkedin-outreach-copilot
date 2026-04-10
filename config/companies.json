@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Amazon",
+    "careersUrl": "https://www.amazon.jobs/en/search?base_query=software+engineer&loc_query=India"
+  },
+  {
+    "name": "Google",
+    "careersUrl": "https://careers.google.com/jobs/results/?q=software+engineer&location=India"
+  },
+  {
+    "name": "Meta",
+    "careersUrl": "https://www.metacareers.com/jobs?q=software+engineer&location=India"
+  },
+  {
+    "name": "Visa",
+    "careersUrl": "https://jobs.smartrecruiters.com/Visa/?keyword=software+engineer&location=India"
+  },
+  {
+    "name": "CRED",
+    "careersUrl": "https://careers.cred.club/openings"
+  }
+]

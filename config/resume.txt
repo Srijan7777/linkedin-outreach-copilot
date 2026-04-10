@@ -1,0 +1,29 @@
+Name: Srijan Bharadwaj
+Email: srijanbharadwaj7777@gmail.com
+LinkedIn: srijan-bharadwaj | GitHub: Srijan7777
+
+Summary:
+Full-stack developer with 2 years of experience building scalable backend systems using Java, Spring Boot, and Dropwizard. Skilled in developing RESTful APIs, microservices, and real-time applications. Delivered high-performance, full-stack solutions with a strong focus on clean architecture, security, and performance.
+
+Experience:
+- UKG | Senior Software Engineer (Aug 2025 – Present)
+  Engineered Java backend services for an employee engagement platform. Built social feed system (posts, occasions, boosts, comments, celebrations). Built React 18 UI components. Integrated GPTW certification workflows. Developed Selenium + Playwright automation test suites.
+
+- Infosys | Specialist Programmer (Aug 2023 – Ongoing)
+  Implemented scalable microservices in SpringBoot + Dropwizard for 100k+ users. Built high-traffic RESTful APIs (1000+ req/min, <50ms response time). Led full microservices lifecycle (LLD, dev, JUnit, Jenkins CI/CD, Kibana monitoring). Optimized SQL queries reducing query time by 40%. Delivered features for networking devices (modems, pods, boosters).
+
+- Amoga Softwares | Software Engineer Intern (June 2023 – Aug 2023)
+  Built backend APIs with Node.js + Express.js, reducing onboarding time by 25%.
+
+Projects:
+- Backup/Restore system (Java, SpringBoot, PSQL, Dropwizard): 99.9% data recovery for modem upgrades, reduced re-provisioning steps by 70%.
+- SRAF Service (Java, SpringBoot, PSQL, Dropwizard): Decoupled modem claim/unclaim handling, reduced provisioning load by 30–40%, 50% faster DB queries.
+
+Skills:
+Languages: Java, C++, JavaScript, SQL
+Frameworks: Spring Boot, Dropwizard, ReactJS, Angular, NodeJS, Firebase
+Tools: Git, Jenkins, Docker, Kubernetes, Kibana, Kafka
+Databases: PostgreSQL, MySQL, MongoDB, Firebase
+
+Education:
+Jaypee Institute of Information Technology — B.Tech in ECE, CGPA: 7.5 (2019–2023)

@@ -1,0 +1,29 @@
+{
+  "targetTitles": [
+    "software engineer",
+    "backend engineer",
+    "senior software engineer",
+    "full stack engineer",
+    "sde",
+    "software developer",
+    "java developer",
+    "backend developer",
+    "platform engineer"
+  ],
+  "targetSkills": [
+    "java", "spring boot", "microservices", "rest api",
+    "node.js", "react", "postgresql", "docker",
+    "kubernetes", "kafka", "aws", "dropwizard"
+  ],
+  "excludeTitles": [
+    "intern", "staff", "principal", "director", "vp",
+    "manager", "lead", "architect", "data scientist",
+    "machine learning", "devops", "sre", "qa", "test"
+  ],
+  "minExperienceYears": 1,
+  "maxExperienceYears": 5,
+  "preferredLocations": [
+    "india", "bangalore", "bengaluru", "hyderabad",
+    "pune", "delhi", "mumbai", "gurgaon", "noida", "remote"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "linkedin-outreach-copilot",
+  "version": "1.0.0",
+  "description": "CLI-driven, human-in-the-loop LinkedIn outreach assistant",
+  "main": "src/index.js",
+  "bin": {
+    "job-copilot": "./src/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "inquirer": "^9.0.0",
+    "playwright": "^1.44.0",
+    "lowdb": "^7.0.0",
+    "dotenv": "^16.0.0",
+    "chalk": "^5.0.0",
+    "ora": "^8.0.0"
+  }
+}
